@@ -182,6 +182,7 @@ oxylabs = ["oxylabs"]
 parallel = ["parallel-web>=1.0"]
 plivo = ["plivo"]
 psycopg = ["psycopg[binary]"]
+readanydoc = ["readanydoc[engine]; python_version >= '3.12'"]
 redmine = ["python-redmine"]
 redshift = ["redshift-connector"]
 reportlab = ["reportlab"]
@@ -694,6 +695,7 @@ module = [
   "pytz.*",
   "qdrant_client.*",
   "rapidocr_onnxruntime.*",
+  "readanydoc.*",
   "redis.*",
   "redisvl.*",
   "replicate.*",
